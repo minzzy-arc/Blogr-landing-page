@@ -1,6 +1,5 @@
 # Blogr-landing-page
 Responsive landing page built with HTML,CSS and JavaSript.
-# Landing Page Project
 
 ## Description
 This is a responsive landing page built using HTML, CSS, and JavaScript. The project demonstrates modern web design principles, responsive layouts, and interactive user interface elements.
